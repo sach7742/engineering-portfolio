@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="6" fill="#080C14"/>
+  <rect x="6.5" y="6.5" width="51" height="51" fill="none" stroke="#263244"/>
+  <path d="M6 14V6h8M58 14V6h-8M6 50v8h8M58 50v8h-8" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <text x="32" y="41" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" fill="#E8EDF5" letter-spacing="-1">SS</text>
+</svg>
